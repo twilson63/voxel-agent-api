@@ -1,0 +1,34 @@
+{
+  "name": "@permaweb/skill-voxel-agent-api",
+  "version": "0.1.0",
+  "description": "WebSocket API for AI agents to connect to voxel world and build autonomously",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "voxel-server": "src/server.mjs",
+    "voxel-client": "src/client.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "client": "node src/client.mjs",
+    "benchmark": "node src/benchmark.mjs",
+    "dev": "node --watch src/server.mjs",
+    "ollama": "node src/integration-ollama.mjs",
+    "claude": "node src/integration-claude.mjs",
+    "openai": "node src/integration-openai.mjs"
+  },
+  "keywords": [
+    "voxel",
+    "websocket",
+    "ai",
+    "benchmark",
+    "agent"
+  ],
+  "dependencies": {
+    "ws": "^8.19.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

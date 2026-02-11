@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: voxel-agent-server
+    env: node
+    buildCommand: npm install
+    startCommand: node voxel-agent-server.js
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: MAX_AGENTS
+        value: 20
+      - key: CHUNK_SERIALIZATION
+        value: "true"
+    healthCheckPath: /
+    instanceCount: 1
+    plan: free
+    diskQuota: 512MB
